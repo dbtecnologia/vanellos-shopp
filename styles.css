@@ -82,3 +82,8 @@
   .brand-footer .brand-image{width:190px;height:50px}
   .brand-footer .brand-image-link{width:190px}
 }
+ .client-delete-link{border:0;background:none;color:rgba(19,33,58,.55);font-size:11px;text-align:left;text-decoration:underline;padding:0;margin-top:-4px}
+.settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-bottom:24px}.settings-card{border:1px solid var(--line);background:#fff;padding:20px;display:grid;gap:10px;align-content:start}.settings-card label{display:grid;gap:6px;font-size:11px;color:rgba(19,33,58,.7)}.settings-card input,.settings-card select{height:42px;border:1px solid var(--line);background:#fff;padding:0 10px;color:var(--ink)}.settings-card small,.settings-info p{font-size:11px;color:rgba(19,33,58,.55);line-height:1.55}.settings-info strong{font-size:20px;color:var(--clay)}
+@media(max-width:700px){.settings-grid{grid-template-columns:1fr}}
+.feature-strip>.feature-link{display:grid;grid-template-columns:30px 1fr;column-gap:8px;align-items:center;color:inherit;transition:color .2s ease}.feature-strip>.feature-link:hover{color:var(--clay)}
+
